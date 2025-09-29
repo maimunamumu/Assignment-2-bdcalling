@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment-2</title>
+    <!-- tailwind css -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <!-- font awesome -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <!-- font -->
+       <style>
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+*{
+    font-family: "Rajdhani", sans-serif;
+}
+</style>
+</head>
+<body class="bg-black text-white">
+ 
+    <header>
+       <nav class="fixed bg-[#171415] px-12 py-4 pt-5  border-r border-gray-400 w-56 h-screen top-0 left-0">
+                    <div class="">
+                        <div class="border-b border-gray-400">
+                             <img class="rounded-full w-50 border-gray-500 border-2 " src="/images/header-left-user.jpg" alt="">
+                   <div class="flex flex-col gap-3  pb-7  ml-3 mt-7">
+                      <div class=" flex gap-2 ">
+                        <i class="fa-solid fa-house text-red-600"></i>
+                        <p class="font-semibold hover:text-[#F20A23] text-gray-400">Home</p>
+                     </div>
+                     <div class=" flex gap-2 ">
+                       <i class="fa-solid fa-file text-red-600"></i>
+                        <p class="font-semibold hover:text-[#F20A23]  text-gray-400">Features</p>
+                     </div>
+                     <div class=" flex gap-2 text-red-600">
+                       <i class="fa-solid fa-user-tie text-red-600"></i>
+                        <p class="font-semibold hover:text-[#F20A23]  text-gray-400">Portfolio</p>
+                     </div>
+                     <div class=" flex gap-2 items-center">
+                        <i class="fa-regular fa-file y text-red-600"></i>
+                        <p class="font-semibold hover:text-[#F20A23]  text-gray-400">Resume</p>
+                     </div>
+                     <div class=" flex gap-2 items-center">
+                        <i class="fa-solid fa-user text-red-600"></i>
+                        <p class="font-semibold hover:text-[#F20A23]  text-gray-400">Clients</p>
+                     </div>
+                     <div class=" flex gap-2 items-center">
+                        <i class="fa-solid fa-cart-shopping text-red-600"></i>
+                        <p class="font-semibold hover:text-[#F20A23]  text-gray-400">Pricing</p>
+                     </div>
+                     <div class=" flex gap-2 items-center ">
+                        <i class="fa-solid fa-image text-[#F20A23] "></i>
+                        <p class="font-semibold hover:text-[#F20A23]  text-gray-400">Blog</p>
+                     </div>
+                     <div class=" flex gap-2 items-center">
+                      <i class="fa-solid fa-comment text-[#F20A23]"></i>
+                        <p class="font-semibold hover:text-[#F20A23]  text-gray-400">Contact</p>
+                     </div>
+                   </div>
+                        </div>
+
+                   <div class="pt-9">
+                    <p class="text-gray-400 font-semibold text-[16px]">Find With me</p>
+                    <div class="flex gap-3 text-gray-100 py-2">
+                       <p class="p-1.5 bg-gray-600 rounded-full hover:bg-red-400"> <i class="fa-brands fa-instagram text-white"></i></p>
+                       <p class="p-1.5 bg-gray-600 rounded-full hover:bg-red-400"> <i class="fa-brands fa-linkedin text-white"></i></p>
+                      <p class="p-1.5 bg-gray-600 rounded-full hover:bg-red-400">  <i class="fa-brands fa-twitter text-white"></i></p>
+                      <p class="p-1.5 bg-gray-600 rounded-full hover:bg-red-400" >  <i class="fa-brands fa-facebook"></i></p>
+                    </div>
+                   </div>
+                    </div>
+                 
+                </nav>
+        <section class="bg-cover bg-black min-w-full " style="background-image: url(/images/banner-background-one.jpg);">
+             <div class="mx-auto container " >
+               <div class="flex justify-between">
+                 
+                <!-- right side -->
+              <div class="  flex items-center justify-center px-12 ml-52">
+            <div class="  ">
+              <h3 class="text-white text-1xl font-semibold">HELLO</h3>
+              <h1 class="text-white text-6xl pt-3 font-semibold">i’m Jane Cooper <br> A
+                  <span class="text-[#FF014F]">  Web Developer</span>
+                   </h1>
+                   <p class="text-gray-400 text-sm w-7/12 py-3">A personal portfolio is a collection of your work, achievements, and skills  that highlights your abilities and professional growth. It serves as</p>
+                  <div class="w-40 bg-[#FF014F] rounded-full text-center my-2">
+                     <p class="text-white  py-3 font-semibold">View Portfolio <i class="fa-solid fa-arrow-right"></i></p>
+                  </div>
+            </div>
+            <!-- img part -->
+            <div class=" relative">
+              <h1 class="text-white font-bold  text-6xl absolute  top-36 animate-bounce duration-500">WEB DESIGNER</h1>
+              <img class=" -translate-x-24" src="images/banner-user-image-02.png" alt="">
+              <h1 class="text-white font-bold  text-6xl absolute  bottom-15 animate-bounce duration-500">WEB DESIGNER</h1>
+            </div>
+         </div>
+             </div>
+             </div>
+              </div> 
+             </section>
+        
+    </header>
+    <main>
+          <!-- second part -->
+           
+               
+             
+           <section class="mx-auto container pl-70 pr-20 py-12 ">
+          <div >
+              <div class="grid grid-cols-2 gap-8">
+                   <div class=" border border-gray-800 hover:border hover:border-red-600 duration-500 cursor-pointer rounded-xl bg-[#141414] ">
+                    <div class="p-9 ">
+                        <h1 class="font-bold text-xl text-white ">01. Success Architecs</h1>
+                      <p class="text-[18px] text-gray-400 pt-3  ">  Business consulting consultants provide expert advice and guida the  a 
+                                businesses to help theme their performance efficiency</p>
+                    </div>
+                  
+            </div>
+                   <div class=" border border-gray-800 hover:border hover:border-red-600 duration-500 cursor-pointer rounded-xl bg-[#141414] ">
+                    <div class="p-9 ">
+                        <h1 class="font-bold text-xl text-white ">01. Success Architecs</h1>
+                      <p class="text-[18px] text-gray-400 pt-3  ">  Business consulting consultants provide expert advice and guida the  a 
+                                businesses to help theme their performance efficiency</p>
+                    </div>
+                  
+            </div>
+                   <div class=" border border-gray-800 hover:border hover:border-red-600 duration-500 cursor-pointer rounded-xl bg-[#141414] ">
+                    <div class="p-9 ">
+                        <h1 class="font-bold text-xl text-white ">01. Success Architecs</h1>
+                      <p class="text-[18px] text-gray-400 pt-3  ">  Business consulting consultants provide expert advice and guida the  a 
+                                businesses to help theme their performance efficiency</p>
+                    </div>
+                  
+            </div>
+                   <div class=" border border-gray-800 hover:border hover:border-red-600 duration-500 cursor-pointer rounded-xl bg-[#141414] ">
+                    <div class="p-9 ">
+                        <h1 class="font-bold text-xl text-white ">01. Success Architecs</h1>
+                      <p class="text-[18px] text-gray-400 pt-3  ">  Business consulting consultants provide expert advice and guida the  a 
+                                businesses to help theme their performance efficiency</p>
+                    </div>
+                  
+            </div>
+                   <div class=" border border-gray-800 hover:border hover:border-red-600 duration-500 cursor-pointer rounded-xl bg-[#141414] ">
+                    <div class="p-9 ">
+                        <h1 class="font-bold text-xl text-white ">01. Success Architecs</h1>
+                      <p class="text-[18px] text-gray-400 pt-3  ">  Business consulting consultants provide expert advice and guida the  a 
+                                businesses to help theme their performance efficiency</p>
+                    </div>
+                  
+            </div>
+                   <div class=" border border-gray-800 hover:border hover:border-red-600 duration-500 cursor-pointer rounded-xl bg-[#141414] ">
+                    <div class="p-9 ">
+                        <h1 class="font-bold text-xl text-white ">01. Success Architecs</h1>
+                      <p class="text-[18px] text-gray-400 pt-3  ">  Business consulting consultants provide expert advice and guida the  a 
+                                businesses to help theme their performance efficiency</p>
+                    </div>
+                  
+            </div>
+                   
+               
+                 
+          </div>
+           </section>
+           <!-- third part -->
+            <section class="mx-auto container pr-20 pl-70 py-12">
+              <div>
+                <div class="text-center w-5/12 mx-auto">
+                  <h1 class="text-lg text-[#FF014F] font-semibold pb-1">LATEST PORTFOLIO</h1>
+                  <h1 class="text-6xl font-bold">Transforming Ideas into Exceptional</h1>
+                  <p class="text-[#929292] py-2 text-sm">Business consulting consultants provide expert advice and guida businesses to help them improve their performance, efficiency, and organizational</p>
+                </div>
+                <!-- img part -->
+                <div class="py-12 grid grid-cols-2 gap-16">
+                  <div>
+                    <img class="border border-gray-800 rounded-lg hover:border hover:border-red-600 duration-500" src="/images/portfoli-img-1.jpg" alt="">
+                   <div class="flex justify-between items-center">
+                    <div>
+                       <h1 class="text-2xl font-semibold hover:border-b hover:border-[#FF014F] pt-8 hover:text-[#FF014F]">Digital Transformation Advisors</h1>
+                    <p class="text-gray-600">Development Coaches</p>
+                    </div>
+                    <button class="py-2 px-3 text-center hover:bg-[#FF014F] duration-500 border border-gray-400 mt-6 rounded-md text-white"><i class="fa-solid fa-arrow-right -rotate-45"></i></button>
+                   </div>
+                  </div>
+                  <div>
+                    <img class="border border-gray-800 rounded-lg hover:border hover:border-red-600 duration-500" src="/images/portfoli-img-2.jpg" alt="">
+                   <div class="flex justify-between items-center">
+                    <div>
+                       <h1 class="text-2xl font-semibold hover:border-b hover:border-[#FF014F] pt-8 hover:text-[#FF014F]">My work is driven by the belief that thoughtful.</h1>
+                    <p class="text-gray-600">Development Coaches</p>
+                    </div>
+                    <button class="py-2 px-3 text-center hover:bg-[#FF014F] duration-500 border border-gray-400 mt-6 rounded-md text-white"><i class="fa-solid fa-arrow-right -rotate-45"></i></button>
+                   </div>
+                  </div>
+                  <div>
+                    <img class="border border-gray-800 rounded-lg hover:border hover:border-red-600 duration-500" src="/images/portfoli-img-3.jpg" alt="">
+                   <div class="flex justify-between items-center">
+                    <div>
+                       <h1 class="text-2xl font-semibold hover:border-b hover:border-[#FF014F] pt-8 hover:text-[#FF014F]">In this portfolio, you’ll find a curated selection</h1>
+                    <p class="text-gray-600">Development Coaches</p>
+                    </div>
+                    <button class="py-2 px-3 text-center hover:bg-[#FF014F] duration-500 border border-gray-400 mt-6 rounded-md text-white"><i class="fa-solid fa-arrow-right -rotate-45"></i></button>
+                   </div>
+                  </div>
+                  <div>
+                    <img class="border border-gray-800 rounded-lg hover:border hover:border-red-600 duration-500" src="/images/portfoli-img-4.jpg" alt="">
+                   <div class="flex justify-between items-center">
+                    <div>
+                       <h1 class="text-2xl font-semibold hover:border-b hover:border-[#FF014F] pt-8 hover:text-[[#FF014F]]">I’ve had the privilege of working with various</h1>
+                    <p class="text-gray-600">Development Coaches</p>
+                    </div>
+                    <button class="py-2 px-3 text-center hover:bg-[#FF014F] duration-500 border border-gray-400 mt-6 rounded-md text-white"><i class="fa-solid fa-arrow-right -rotate-45"></i></button>
+                   </div>
+                  </div>
+                
+                </div>
+              </div>
+            </section>
+
+            <!-- four part -->
+             <section class="mx-auto container pl-70 pr-20 pt-12">
+              <div>
+                <div class="text-center w-5/12 mx-auto">
+                  <h2 class="text-[#FF014F] text-lg font-medium">Education & Experience</h2>
+                  <h1 class="text-6xl font-bold leading-16">Empowering Creativity through</h1>
+                  <p class="py-4 text-sm text-gray-500">Business consulting consultants provide expert advice and guida businesses to help them improve their performance, efficiency, and organizational</p>
+                </div>
+                <div class="w-3/12 mt-7  flex items-center justify-between">
+                  <div><h1 class="text-4xl font-bold">Education</h1></div>
+                 <div>
+                   <img class="" src="/images/custom-line.png" alt="">
+                 </div>
+                </div>
+                  <div class="grid grid-cols-2 gap-8 py-12">
+                   <div class=" border border-gray-800 hover:border hover:border-red-600 duration-500 cursor-pointer rounded-xl bg-[#141414] ">
+                    <div class="p-6 ">
+                        <h1 class="font-bold text-lg text-white ">Trainer Marketing</h1>
+                        <h1 class="text-lg font-semibold">2005-2009</h1>
+                      <p class="text-[18px] text-gray-400 pt-3  "> A personal portfolio is a curated collection of an individual's professional work, showcasing their skills, experience A personal portfolio.</p>
+                    </div>
+                  
+            </div>
+                   <div class=" border border-gray-800 hover:border hover:border-red-600 duration-500 cursor-pointer rounded-xl bg-[#141414] ">
+                    <div class="p-6 ">
+                        <h1 class="font-bold text-lg text-white ">Trainer Marketing</h1>
+                        <h1 class="text-lg font-semibold">2005-2009</h1>
+                      <p class="text-[18px] text-gray-400 pt-3  "> A personal portfolio is a curated collection of an individual's professional work, showcasing their skills, experience A personal portfolio.</p>
+                    </div>
+                  
+            </div>
+                   <div class=" border border-gray-800 hover:border hover:border-red-600 duration-500 cursor-pointer rounded-xl bg-[#141414] ">
+                    <div class="p-6 ">
+                        <h1 class="font-bold text-lg text-white ">Trainer Marketing</h1>
+                        <h1 class="text-lg font-semibold">2005-2009</h1>
+                      <p class="text-[18px] text-gray-400 pt-3  "> A personal portfolio is a curated collection of an individual's professional work, showcasing their skills, experience A personal portfolio.</p>
+                    </div>
+                  
+            </div>
+                   <div class=" border border-gray-800 hover:border hover:border-red-600 duration-500 cursor-pointer rounded-xl bg-[#141414] ">
+                    <div class="p-6 ">
+                        <h1 class="font-bold text-lg text-white ">Trainer Marketing</h1>
+                        <h1 class="text-lg font-semibold">2005-2009</h1>
+                      <p class="text-[18px] text-gray-400 pt-3  "> A personal portfolio is a curated collection of an individual's professional work, showcasing their skills, experience A personal portfolio.</p>
+                    </div>
+                  
+            </div>
+
+                
+               
+                 
+          </div>
+              </div>
+             </section>
+           <!-- five part -->
+            <section class="mx-auto container pl-70 pr-20  py-12 border border-gray-400">
+            <div class="flex">
+               <div class="flex justify-between gap-28 items-center">
+             <div>
+               <div class=" mt-7  flex items-center  gap-10">
+                  <div><h1 class="text-4xl font-bold">Education</h1></div>
+                 <div>
+                   <img class="" src="/images/custom-line.png" alt="">
+                 </div>
+                </div>
+                <div class="py-7">
+                  <h2 class="text-[#FF014F] font-semibold text-lg">experience</h2>
+                  <h1 class="text-2xl font-bold">Soft Tech (2 Years)</h1>
+                  <p class="text-lg text-gray-200">UI/UX Designer</p>
+                  <p class="text-gray-500 text-lg pt-4">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum desi dolore eu fugiat nulla pariatu Duis aute irure.</p>
+                </div>
+                <div class="py-7">
+                  <h2 class="text-[#FF014F] font-semibold text-lg">experience</h2>
+                  <h1 class="text-2xl font-bold">Soft Tech (2 Years)</h1>
+                  <p class="text-lg text-gray-200">UI/UX Designer</p>
+                  <p class="text-gray-500 text-lg pt-4">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum desi dolore eu fugiat nulla pariatu Duis aute irure.</p>
+                </div>
+             </div>
+             <div>
+              <img class="rounded-xl" src="/images/expert-img (1).jpg" alt="">
+             </div>
+             </div>
+            </div>
+            </section>
+
+            <!-- six part -->
+
+            <section class="mx-auto container pl-70 pr-20 py-12 ">
+                <div class="grid grid-cols-4 items-center gap-0">
+                    <div class="p-8 border border-gray-800">
+                        <img class=""  src="/images/company-logo-1.svg" alt="">
+                    </div>
+                    <div class="p-7.5 border border-gray-800">
+                        <img class="" src="/images/company-logo-2.svg" alt="">
+                    </div>
+                    <div class="p-7 border border-gray-800">
+                        <img src="/images/company-logo-3.svg" alt="">
+                    </div>
+                    <div class="p-7 border border-gray-800">
+                        <img src="/images/company-logo-4.svg" alt="">
+                    </div>
+                    <div class="p-6 border border-gray-800">
+                        <img class="w-96" src="/images/company-logo-5.svg" alt="">
+                    </div>
+                    <div class="p-6 border border-gray-800">
+                        <img src="/images/company-logo-6.svg" alt="">
+                    </div>
+                    <div class="p-6 border border-gray-800">
+                        <img src="/images/company-logo-7.svg" alt="">
+                    </div>
+                    <div class="p-6 border border-gray-800">
+                        <img src="/images/company-logo-8.svg" alt="">
+                    </div>
+                </div>
+            </section>
+
+            <!-- seven section -->
+
+            <section class="mx-auto container pl-70 pr-0 py-12">
+                     <div>
+                        <div class="text-center w-6/12 mx-auto">
+                  <h2 class="text-[#FF014F] text-xl font-semibold uppercase">My Price plan</h2>
+                  <h1 class="text-5xl font-bold leading-16 py-4 leading-1">Enhancing Collaboration between Remote</h1>
+                </div>
+
+                <!-- card -->
+
+                <div class="grid grid-cols-3 gap-20 mt-20">
+                  <div class="bg-[#141414] hover:border hover:border-red-600 duration-500 p-6 rounded-xl scale-110">
+                     
+                      <div class="border-b border-gray-700 pb-4 ">
+                         <h1 class="text-lg font-bold">Stater</h1> 
+                      <h1 class="text-6xl font-bold">$ 5.00</h1>
+                      <p class="text-lg font-bold">Per Month</p> 
+                      </div>  
+
+                      <div class="py-4">
+                          <div class="flex items-center gap-4 py-2">
+                          <p class="bg-[#F9014D] w-8 rounded-full py-1  text-center">  <i class="fa-solid fa-arrow-right w-1    "></i></p>
+                            <p class="text-lg font-semibold text-gray-500">5 Social Media Account</p>
+                          </div>
+                          <div class="flex items-center gap-4 py-2">
+                          <p class="bg-[#F9014D] w-8 rounded-full py-1  text-center">  <i class="fa-solid fa-arrow-right w-1    "></i></p>
+                            <p class="text-lg font-semibold text-gray-500">5 Social Media Account</p>
+                          </div>
+                          <div class="flex items-center gap-4 py-2">
+                          <p class="bg-[#F9014D] w-8 rounded-full py-1  text-center">  <i class="fa-solid fa-arrow-right w-1    "></i></p>
+                            <p class="text-lg font-semibold text-gray-500">5 Social Media Account</p>
+                          </div>
+                      </div>
+
+                      <div class="mt-8">
+                        <button class="px-8 py-2 rounded-full border border-gray-600 font-semibold text-gray-400">Get Started <i class="fa-solid fa-arrow-right w-1   ml-2 "></i></button>
+                        
+                      </div>
+                  </div>
+                  <div class="bg-[#141414] p-6 rounded-xl scale-125 hover:border hover:border-red-600 duration-500">
+                     
+                      <div class="border-b border-gray-800 pb-4">
+                         <h1 class="text-lg font-bold">Stater</h1> 
+                      <h1 class="text-6xl font-bold">$ 230.00</h1>
+                      <p class="text-lg font-bold">Per Month</p> 
+                      </div>  
+
+                      <div class="py-4">
+                          <div class="flex items-center gap-4 py-2">
+                          <p class="bg-[#F9014D] w-8 rounded-full py-1  text-center">  <i class="fa-solid fa-arrow-right w-1    "></i></p>
+                            <p class="text-lg font-semibold text-gray-500">5 Social Media Account</p>
+                          </div>
+                          <div class="flex items-center gap-4 py-2">
+                          <p class="bg-[#F9014D] w-8 rounded-full py-1  text-center">  <i class="fa-solid fa-arrow-right w-1    "></i></p>
+                            <p class="text-lg font-semibold text-gray-500">5 Social Media Account</p>
+                          </div>
+                          <div class="flex items-center gap-4 py-2">
+                          <p class="bg-[#F9014D] w-8 rounded-full py-1  text-center">  <i class="fa-solid fa-arrow-right w-1    "></i></p>
+                            <p class="text-lg font-semibold text-gray-500">5 Social Media Account</p>
+                          </div>
+                          <div class="flex items-center gap-4 py-2">
+                          <p class="bg-[#F9014D] w-8 rounded-full py-1  text-center">  <i class="fa-solid fa-arrow-right w-1    "></i></p>
+                            <p class="text-lg font-semibold text-gray-500">5 Social Media Account</p>
+                          </div>
+                      </div>
+
+                      <div class="mt-8">
+                        <button class="px-8 py-2 rounded-full bg-[#F9014D] font-semibold text-white">Get Started <i class="fa-solid fa-arrow-right w-1   ml-2 "></i></button>
+                        
+                      </div>
+                  </div>
+                  <div class="bg-[#141414] p-6 rounded-xl  scale-110 hover:border hover:border-red-600 duration-500">
+                     
+                      <div class="border-b border-gray-800 pb-4">
+                         <h1 class="text-lg font-bold">Stater</h1> 
+                      <h1 class="text-6xl font-bold">$ 48.00</h1>
+                      <p class="text-lg font-bold">Per Month</p> 
+                      </div>  
+
+                      <div class="py-4">
+                          <div class="flex items-center gap-4 py-2">
+                          <p class="bg-[#F9014D] w-8 rounded-full py-1  text-center">  <i class="fa-solid fa-arrow-right w-1    "></i></p>
+                            <p class="text-lg font-semibold text-gray-500">5 Social Media Account</p>
+                          </div>
+                          <div class="flex items-center gap-4 py-2">
+                          <p class="bg-[#F9014D] w-8 rounded-full py-1  text-center">  <i class="fa-solid fa-arrow-right w-1    "></i></p>
+                            <p class="text-lg font-semibold text-gray-500">5 Social Media Account</p>
+                          </div>
+                          <div class="flex items-center gap-4 py-2">
+                          <p class="bg-[#F9014D] w-8 rounded-full py-1  text-center">  <i class="fa-solid fa-arrow-right w-1    "></i></p>
+                            <p class="text-lg font-semibold text-gray-500">5 Social Media Account</p>
+                          </div>
+                      </div>
+
+                      <div class="mt-8">
+                        <button class="px-8 py-2 rounded-full border border-gray-600 font-semibold text-gray-400">Get Started <i class="fa-solid fa-arrow-right w-1   ml-2 "></i></button>
+                        
+                      </div>
+                  </div>
+                </div>
+                     </div>
+            </section>
+    <footer></footer>
+</body>
+</html>
